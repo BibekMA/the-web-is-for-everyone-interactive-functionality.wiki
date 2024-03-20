@@ -4,7 +4,7 @@
 #### Server.js 
 
 
-```
+```JS
 In directus heb je data en informatie staan. Dit moet je fetchen
 
 // Importeer de zelfgemaakte functie fetchJson uit de ./helpers map
@@ -12,30 +12,30 @@ import fetchJson from './helpers/fetch-json.js'
 
 ```
 
-```
+```JS
 // Importeer het npm pakket express uit de node_modules map
 import express from 'express'
 
 ```
-```
+```JS
 // Maak een nieuwe express app aan
 const app = express()
 ```
-```
+```JS
 // Stel ejs in als template engine
 app.set('view engine', 'ejs')
 ```
-```
+```JS
 // Stel de map met ejs templates in
 app.set('views', './views')
 ```
-```
+```JS
 // Gebruik de map 'public' voor statische resources, zoals stylesheets, afbeeldingen en client-side JavaScript
 app.use(express.static('public'))
 ```
 
 ** hier begin je met het schrijven van de routes, en link je dus de pagina's mee **
-```
+```JS
 // Maak een GET route voor de index
 
 app.get('/', function (request, response) {
@@ -53,11 +53,11 @@ app.get('/', function (request, response) {
 ```
 **Als laats maak je een poortnummer aan en maak je een local host**
 
-```
+```JS
 // stel hier je poortnummer in
 app.set('port', process.env.PORT || 8000)
 ```
-```
+```JS
 // Start express op, haal daarbij het zojuist ingestelde poortnummer op
 app.listen(app.get('port'), function () {
   // Toon een bericht in de console en geef het poortnummer door
