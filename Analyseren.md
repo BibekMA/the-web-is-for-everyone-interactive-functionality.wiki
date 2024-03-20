@@ -7,7 +7,7 @@ Ik heb een nieuwe opdrachtgever gekregen. Ik heb zelf nog niet kennis kunnen mak
 
 #### User story's
 
-18: [Als bedrijf wil ik een score voor een bepaalde SDG voor een bepaalde stakeholder kunnen opslaan] <br>
-20: [Als bedrijf wil ik een lijst van relevante SDG's per stakeholder kunnen opslaan] <br>
-19: [Als bedrijf wil ik een stakeholder kunnen toevoegen bij mijn eigen bedrijf] <br>
-21: [Als bedrijf wil ik kunnen inloggen op mijn eigen bedrijfspagina] <br>
+18: Als bedrijf wil ik een score voor een bepaalde SDG voor een bepaalde stakeholder kunnen opslaan <br>
+20: Als bedrijf wil ik een lijst van relevante SDG's per stakeholder kunnen opslaan <br>
+19: Als bedrijf wil ik een stakeholder kunnen toevoegen bij mijn eigen bedrijf <br>
+21: Als bedrijf wil ik kunnen inloggen op mijn eigen bedrijfspagina <br>
