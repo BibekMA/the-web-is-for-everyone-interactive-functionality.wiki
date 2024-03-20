@@ -51,14 +51,16 @@ app.get('/', function (request, response) {
 })
 
 ```
+**Als laats maak je een poortnummer aan en maak je een local host**
 
-// Stel het poortnummer in waar express op moet gaan luisteren
+```
+// stel hier je poortnummer in
 app.set('port', process.env.PORT || 8000)
-
+```
+```
 // Start express op, haal daarbij het zojuist ingestelde poortnummer op
 app.listen(app.get('port'), function () {
   // Toon een bericht in de console en geef het poortnummer door
   console.log(`Application started on http://localhost:${app.get('port')}`)
 })
-
-,,,
+```
