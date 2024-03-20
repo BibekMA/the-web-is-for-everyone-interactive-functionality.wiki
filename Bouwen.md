@@ -35,15 +35,19 @@ app.use(express.static('public'))
 ```
 
 ** hier begin je met het schrijven van de routes, en link je dus de pagina's mee **
+
+Met Get haal je informatie op 
+
 ```JS
 // Maak een GET route voor de index
 
 app.get('/', function (request, response) {
 
-  // Haal alle companies uit de directus API op
+  // Hierbij word de URL opgehaald en kun je er 
+  // een Json file van maken i.p.v. dat het een link is. 
+  // Als laatst wordt het vernoemd naar apiData
 
   fetchJson("https://fdnd-agency.directus.app/items/hf_companies").then((apiData) => {
-    // apiData bevat gegevens van alle companies (namen en id etc.)
    
     // Render index.ejs uit de views map en geef de opgehaalde data mee als variabele, genaamd companies
     response.render('index', {companies: apiData.data })
