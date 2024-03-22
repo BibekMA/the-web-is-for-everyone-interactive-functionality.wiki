@@ -1,9 +1,10 @@
 
-### Breakdown Homepagina/overzichtspagina
+### Ui states 
 
 ![20240320_183026](https://github.com/BibekMA/the-web-is-for-everyone-interactive-functionality/assets/144009662/3396ce58-5955-4834-a0fe-4fb8be7ddc9c)
 
-### Ui states 
+### Breakdown Homepagina/overzichtspagina
+
 ![20240320_183001](https://github.com/BibekMA/the-web-is-for-everyone-interactive-functionality/assets/144009662/ab02eaca-d912-47af-a106-7b0a84564442)
 
 ### UML diagram
