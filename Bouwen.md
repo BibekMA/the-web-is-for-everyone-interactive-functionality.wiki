@@ -68,3 +68,23 @@ app.listen(app.get('port'), function () {
   console.log(`Application started on http://localhost:${app.get('port')}`)
 })
 ```
+
+**Hier heb ik een loop gemaakt**
+
+Dit is een for each loop. Je start hem door hem te openen: <% companies.forEach(companie => { %>, vervolgens <br>
+moet je hem ook weer sluiten: <% }) %>  
+
+
+```JS
+
+ <div class="container">
+        <% companies.forEach(companie => { %>
+        <input type="radio" name="bedrijven" />
+        <label for="bedrijven">
+              <p>
+            <%= companie.name %>
+            <%= companie.id %>
+              </p>
+        </label>
+        <% }) %>  
+```
