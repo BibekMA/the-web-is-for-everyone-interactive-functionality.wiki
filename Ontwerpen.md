@@ -19,6 +19,8 @@ Als laatste kom je dus op de dashboard uit, dit zou ook kunnen gezien worden als
 
 ### Breakdown Homepagina/overzichtspagina
 
+Hier staat de breakdown van mijn overzichtspagina van alle bedrijven. Je komt op de homepagina en vervolgens maak je een keuze in welke bedrijf je wilt selecteren. Als je eenmaal een bedrijf hebt geselecteerd kun je door naar de dashboard.
+
 ![20240320_183001](https://github.com/BibekMA/the-web-is-for-everyone-interactive-functionality/assets/144009662/ab02eaca-d912-47af-a106-7b0a84564442)
 
 ### UML diagram
